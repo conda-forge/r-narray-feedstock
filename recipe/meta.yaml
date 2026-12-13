@@ -3,7 +3,7 @@
 
 package:
   name: r-narray
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc888e22186e120e6e5d2024c14e25ebb3950364f4ce28b4bddabb6eee82599a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
